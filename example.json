@@ -1,0 +1,24 @@
+{
+  "name": "cron-dst",
+  "title": "Does your cron job skip or run twice at daylight savings?",
+  "article": "https://fullstack.school/cron-job-daylight-savings/",
+  "measured": {
+    "on": "22 Dec 2026 · fake clock · Node 24.23.0, Linux · node-cron 4.6.0, cron 5.0.1, croner 11.2.0, pg-boss 12.43.0 on PGlite 0.6.4",
+    "items": [
+      {
+        "value": "0 runs",
+        "label": "of a 02:30 New York job on 8 Mar from node-cron 4.6.0 and pg-boss 12.43.0; cron and croner ran it at 03:00"
+      },
+      {
+        "value": "1 h late",
+        "label": "node-cron's 23:30 Beirut job on the fall-back night with the process on UTC; with the process in Beirut, no run"
+      },
+      {
+        "value": "1 run",
+        "label": "per local day from the run-key scheduler through all six changes, every tick fired four times"
+      }
+    ]
+  },
+  "tryInXano": false,
+  "proves": "node-cron, cron, croner and pg-boss run through six daylight saving changes, and a run-key job that fires once per local day."
+}

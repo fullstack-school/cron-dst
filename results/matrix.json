@@ -1,0 +1,588 @@
+[
+ {
+  "library": "node-cron",
+  "case": "ny-spring",
+  "tz": "UTC",
+  "fires": []
+ },
+ {
+  "library": "node-cron",
+  "case": "ny-spring",
+  "tz": "America/New_York",
+  "fires": []
+ },
+ {
+  "library": "cron",
+  "case": "ny-spring",
+  "tz": "UTC",
+  "fires": [
+   1772953200000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "ny-spring",
+  "tz": "America/New_York",
+  "fires": [
+   1772953200000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "ny-spring",
+  "tz": "UTC",
+  "fires": [
+   1772953200000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "ny-spring",
+  "tz": "America/New_York",
+  "fires": [
+   1772953200000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "ny-spring",
+  "tz": "UTC",
+  "fires": []
+ },
+ {
+  "library": "pg-boss",
+  "case": "ny-spring",
+  "tz": "America/New_York",
+  "fires": []
+ },
+ {
+  "library": "node-cron",
+  "case": "ny-fall",
+  "tz": "UTC",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "ny-fall",
+  "tz": "America/New_York",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "ny-fall",
+  "tz": "UTC",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "ny-fall",
+  "tz": "America/New_York",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "ny-fall",
+  "tz": "UTC",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "ny-fall",
+  "tz": "America/New_York",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "ny-fall",
+  "tz": "UTC",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "ny-fall",
+  "tz": "America/New_York",
+  "fires": [
+   1793511000000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "lh-spring",
+  "tz": "UTC",
+  "fires": []
+ },
+ {
+  "library": "node-cron",
+  "case": "lh-spring",
+  "tz": "Australia/Lord_Howe",
+  "fires": []
+ },
+ {
+  "library": "cron",
+  "case": "lh-spring",
+  "tz": "UTC",
+  "fires": [
+   1791041400000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "lh-spring",
+  "tz": "Australia/Lord_Howe",
+  "fires": [
+   1791041400000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "lh-spring",
+  "tz": "UTC",
+  "fires": [
+   1791041400000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "lh-spring",
+  "tz": "Australia/Lord_Howe",
+  "fires": [
+   1791041400000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "lh-spring",
+  "tz": "UTC",
+  "fires": []
+ },
+ {
+  "library": "pg-boss",
+  "case": "lh-spring",
+  "tz": "Australia/Lord_Howe",
+  "fires": []
+ },
+ {
+  "library": "node-cron",
+  "case": "lh-fall",
+  "tz": "UTC",
+  "fires": [
+   1775315700000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "lh-fall",
+  "tz": "Australia/Lord_Howe",
+  "fires": []
+ },
+ {
+  "library": "cron",
+  "case": "lh-fall",
+  "tz": "UTC",
+  "fires": [
+   1775313900000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "lh-fall",
+  "tz": "Australia/Lord_Howe",
+  "fires": [
+   1775313900000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "lh-fall",
+  "tz": "UTC",
+  "fires": [
+   1775313900000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "lh-fall",
+  "tz": "Australia/Lord_Howe",
+  "fires": [
+   1775313900000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "lh-fall",
+  "tz": "UTC",
+  "fires": [
+   1775313900000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "lh-fall",
+  "tz": "Australia/Lord_Howe",
+  "fires": [
+   1775313900000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "beirut-spring",
+  "tz": "UTC",
+  "fires": []
+ },
+ {
+  "library": "node-cron",
+  "case": "beirut-spring",
+  "tz": "Asia/Beirut",
+  "fires": []
+ },
+ {
+  "library": "cron",
+  "case": "beirut-spring",
+  "tz": "UTC",
+  "fires": [
+   1774735200000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "beirut-spring",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1774735200000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "beirut-spring",
+  "tz": "UTC",
+  "fires": [
+   1774735200000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "beirut-spring",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1774735200000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "beirut-spring",
+  "tz": "UTC",
+  "fires": []
+ },
+ {
+  "library": "pg-boss",
+  "case": "beirut-spring",
+  "tz": "Asia/Beirut",
+  "fires": []
+ },
+ {
+  "library": "node-cron",
+  "case": "beirut-fall",
+  "tz": "UTC",
+  "fires": [
+   1792877400000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "beirut-fall",
+  "tz": "Asia/Beirut",
+  "fires": []
+ },
+ {
+  "library": "cron",
+  "case": "beirut-fall",
+  "tz": "UTC",
+  "fires": [
+   1792873800000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "beirut-fall",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1792873800000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "beirut-fall",
+  "tz": "UTC",
+  "fires": [
+   1792873800000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "beirut-fall",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1792873800000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "beirut-fall",
+  "tz": "UTC",
+  "fires": [
+   1792873800000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "beirut-fall",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1792873800000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "ny-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "ny-fall-every30",
+  "tz": "America/New_York",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "ny-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793512800000,
+   1793514600000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "ny-fall-every30",
+  "tz": "America/New_York",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793512800000,
+   1793514600000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "ny-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793512800000,
+   1793514600000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "ny-fall-every30",
+  "tz": "America/New_York",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793512800000,
+   1793514600000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "ny-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793512800000,
+   1793514600000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "ny-fall-every30",
+  "tz": "America/New_York",
+  "fires": [
+   1793507400000,
+   1793509200000,
+   1793511000000,
+   1793512800000,
+   1793514600000,
+   1793516400000,
+   1793518200000,
+   1793520000000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "beirut-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1792870200000,
+   1792875600000,
+   1792877400000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ },
+ {
+  "library": "node-cron",
+  "case": "beirut-fall-every30",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1792870200000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "beirut-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1792870200000,
+   1792872000000,
+   1792873800000,
+   1792875600000,
+   1792877400000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ },
+ {
+  "library": "cron",
+  "case": "beirut-fall-every30",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1792870200000,
+   1792872000000,
+   1792873800000,
+   1792875600000,
+   1792877400000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "beirut-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1792870200000,
+   1792872000000,
+   1792873800000,
+   1792875600000,
+   1792877400000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ },
+ {
+  "library": "croner",
+  "case": "beirut-fall-every30",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1792870200000,
+   1792872000000,
+   1792873800000,
+   1792875600000,
+   1792877400000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "beirut-fall-every30",
+  "tz": "UTC",
+  "fires": [
+   1792870200000,
+   1792872000000,
+   1792873800000,
+   1792875600000,
+   1792877400000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ },
+ {
+  "library": "pg-boss",
+  "case": "beirut-fall-every30",
+  "tz": "Asia/Beirut",
+  "fires": [
+   1792870200000,
+   1792872000000,
+   1792873800000,
+   1792875600000,
+   1792877400000,
+   1792879200000,
+   1792881000000,
+   1792882800000
+  ]
+ }
+]
