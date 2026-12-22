@@ -17,9 +17,9 @@
     "once": "node src/once-demo.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@types/node": "24.19.4",
-    "typescript": "7.0.2",
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2",
     "@sinonjs/fake-timers": "15.5.0",
     "@types/pg": "8.23.1"
   },
